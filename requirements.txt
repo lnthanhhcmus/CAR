@@ -1,0 +1,14 @@
+# Versions used for the reported runs: torch 2.11.0 (CUDA 13.0), transformers 5.20.1,
+# datasets 5.1.0, accelerate 1.16.0, Python 3.13.
+torch>=2.11
+torchvision
+transformers>=5.20
+accelerate>=1.16
+datasets>=5.1
+numpy
+pandas
+Pillow
+PyYAML
+tqdm
+sentencepiece
+# faiss is optional: the retrieval of this repository uses an exact search in PyTorch.
