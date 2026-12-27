@@ -1,0 +1,4 @@
+# ScienceQA with the context ("hint") field in the prompt of every condition. Retrieval is unchanged.
+infer -d scienceqa -m qwen -c none car minimal flat --style hint --batch 16
+infer -d scienceqa -m phi -c none car --style hint
+infer -d scienceqa -m llava -c none car --style hint --batch 8

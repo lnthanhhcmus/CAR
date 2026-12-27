@@ -1,0 +1,7 @@
+# Final evaluation, Phi-3.5-Vision (includes the TextVQA baseline).
+wait runs/textvqa/retr/k1.info.json
+infer -d scienceqa -m phi -c k1 --style hint+sel
+infer -d aokvqa -m phi -c k1 --style sel
+infer -d mmmu -m phi -c k1 --style direct+sel
+infer -d textvqa -m phi -c none
+infer -d textvqa -m phi -c k1 --style sel

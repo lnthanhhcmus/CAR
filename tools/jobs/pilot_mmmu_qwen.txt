@@ -1,0 +1,5 @@
+# Pilot: Qwen2-VL on MMMU. Step-by-step template needs more than 256 new tokens to reach the
+# answer line (7 of 8 smoke answers were cut), so the reasoning runs use 1024.
+infer -d mmmu -m qwen -c none car minimal --max-new 1024 --batch 16
+infer -d mmmu -m qwen -c none car flat typed1 rocchio car_legacy --style direct --batch 16
+infer -d mmmu -m qwen -c flat typed1 rocchio car_legacy --max-new 1024 --batch 16

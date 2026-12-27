@@ -1,0 +1,9 @@
+# Qwen2-VL on the other three benchmarks: none, car, the retrieval-strategy baselines, and two
+# reference conditions (minimal = short template without caption, car_legacy = earlier retrieval
+# implementation). Each block waits for its retrieval files.
+wait runs/scienceqa/retr/k9.info.json
+infer -d scienceqa -m qwen -c none car minimal flat typed1 rocchio car_legacy --batch 16
+wait runs/aokvqa/retr/k9.info.json
+infer -d aokvqa -m qwen -c none car minimal flat typed1 rocchio car_legacy --batch 16
+wait runs/textvqa/retr/car_legacy.info.json
+infer -d textvqa -m qwen -c none car minimal --batch 16

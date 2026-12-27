@@ -1,0 +1,15 @@
+# Qwen2-VL component ablations around the full block (alpha 0.6, gamma 0.5, K' 500, K_final 3, tau 0.05).
+# Each ablation changes one factor.
+# MMMU in the answer-only style (no unparsed answers, fast).
+infer -d mmmu -m qwen -c car_P car_PA only_I only_Q only_C ord_IAP ord_API map_onto map_useA map_rand1 map_rand2 map_rand3 a0 g0 a0g0 k1 k5 k7 k9 recur --style direct --batch 16
+infer -d scienceqa -m qwen -c car_P car_PA only_I only_Q only_C ord_IAP ord_API map_onto map_useA map_rand1 map_rand2 map_rand3 --batch 16
+wait runs/aokvqa/retr/k9.info.json
+infer -d aokvqa -m qwen -c k1 k5 k7 k9 a0 g0 --batch 16
+# runs with temperature 0.3 and three seeds. With the default generation config of Qwen2-VL (top_k = 1)
+# these are effectively greedy, so they are not independent samples and are not reported.
+infer -d mmmu -m qwen -c none car --style direct --temperature 0.3 --seed 1 --batch 16
+infer -d mmmu -m qwen -c none car --style direct --temperature 0.3 --seed 2 --batch 16
+infer -d mmmu -m qwen -c none car --style direct --temperature 0.3 --seed 3 --batch 16
+infer -d scienceqa -m qwen -c none car --temperature 0.3 --seed 1 --batch 16
+infer -d scienceqa -m qwen -c none car --temperature 0.3 --seed 2 --batch 16
+infer -d scienceqa -m qwen -c none car --temperature 0.3 --seed 3 --batch 16

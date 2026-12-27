@@ -1,0 +1,16 @@
+# Final evaluation, Qwen2-VL. Setting chosen on the development splits: one statement per stage (k1)
+# with the selective-use presentation (sel). Matched baseline = existing none / none__hint / none__direct.
+atomic
+retrieve -d scienceqa -c k1
+retrieve -d textvqa -c k1
+infer -d scienceqa -m qwen -c k1 --style hint+sel --batch 16
+infer -d aokvqa -m qwen -c k1 --style sel --batch 16
+infer -d mmmu -m qwen -c k1 --style direct+sel --batch 8
+infer -d textvqa -m qwen -c k1 --style sel --batch 16
+# Reference rows for the supplement: full block (K_final = 3) with the selective presentation, compact block without it.
+infer -d scienceqa -m qwen -c car --style hint+sel --batch 16
+infer -d aokvqa -m qwen -c car --style sel --batch 16
+infer -d mmmu -m qwen -c car --style direct+sel --batch 8
+infer -d textvqa -m qwen -c car --style sel --batch 16
+infer -d scienceqa -m qwen -c k1 --style hint --batch 16
+infer -d textvqa -m qwen -c k1 --batch 16

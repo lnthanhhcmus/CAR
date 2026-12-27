@@ -1,0 +1,12 @@
+# Full block, standard presentation, for the two other open backbones.
+infer -d mmmu -m llava -c none car --style direct --batch 8
+infer -d scienceqa -m llava -c none car --batch 8
+wait runs/aokvqa/retr/k9.info.json
+infer -d aokvqa -m llava -c none car --batch 8
+infer -d mmmu -m llava -c none car --max-new 1024 --batch 8
+infer -d mmmu -m phi -c none car --style direct
+infer -d scienceqa -m phi -c none car
+infer -d aokvqa -m phi -c none car
+wait runs/textvqa/retr/car_legacy.info.json
+infer -d textvqa -m llava -c none car --batch 8
+infer -d textvqa -m phi -c none car

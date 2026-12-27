@@ -1,0 +1,5 @@
+# Phi-3.5-Vision, full block, then the LLaVA TextVQA runs that had been stopped to free GPU memory.
+infer -d mmmu -m phi -c none car --style direct
+infer -d scienceqa -m phi -c none car
+infer -d aokvqa -m phi -c none car
+infer -d textvqa -m llava -c none car --batch 8

@@ -1,0 +1,13 @@
+# Qwen2-VL on the development splits: retrieval variants x two ways of presenting the knowledge.
+wait runs/scienceqa_dev/retr/flat.info.json
+infer -d scienceqa_dev -m qwen -c none car k1 only_Q k1_Q k1_QC flat --style hint --batch 16
+infer -d scienceqa_dev -m qwen -c car k1 only_Q k1_Q k1_QC flat --style hint+sel --batch 16
+wait runs/aokvqa_dev/retr/flat.info.json
+infer -d aokvqa_dev -m qwen -c none car k1 only_Q k1_Q k1_QC flat --batch 16
+infer -d aokvqa_dev -m qwen -c car k1 only_Q k1_Q k1_QC flat --style sel --batch 16
+wait runs/mmmu_dev/retr/flat.info.json
+infer -d mmmu_dev -m qwen -c none car k1 only_Q k1_Q k1_QC flat --style direct --batch 8
+infer -d mmmu_dev -m qwen -c car k1 only_Q k1_Q k1_QC flat --style direct+sel --batch 8
+wait runs/textvqa_dev/retr/flat.info.json
+infer -d textvqa_dev -m qwen -c none car k1 only_Q k1_Q k1_QC flat --batch 16
+infer -d textvqa_dev -m qwen -c car k1 only_Q k1_Q k1_QC flat --style sel --batch 16

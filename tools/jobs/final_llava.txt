@@ -1,0 +1,6 @@
+# Final evaluation, LLaVA-1.6.
+wait runs/textvqa/retr/k1.info.json
+infer -d scienceqa -m llava -c k1 --style hint+sel --batch 8
+infer -d aokvqa -m llava -c k1 --style sel --batch 8
+infer -d mmmu -m llava -c k1 --style direct+sel --batch 8
+infer -d textvqa -m llava -c k1 --style sel --batch 8

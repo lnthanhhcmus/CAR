@@ -1,0 +1,8 @@
+# Encoding and retrieval for everything that the full run needs (no VLM). Runs next to the pilot.
+retrieve -d mmmu -c recur car_P car_PA ord_IAP ord_API ord_AIP ord_PIA ord_IPA map_onto map_useA map_rand1 map_rand2 map_rand3 a0 g0 a0g0 k1 k5 k7 k9
+encode -d scienceqa
+retrieve -d scienceqa -c car car_legacy flat typed1 rocchio recur car_P car_PA ord_IAP ord_API map_onto map_useA map_rand1 map_rand2 map_rand3 a0 g0 a0g0 k1 k5 k7 k9
+encode -d aokvqa
+retrieve -d aokvqa -c car car_legacy flat typed1 rocchio recur car_P car_PA ord_IAP ord_API map_onto map_useA map_rand1 map_rand2 map_rand3 a0 g0 a0g0 k1 k5 k7 k9
+encode -d textvqa
+retrieve -d textvqa -c car car_legacy flat typed1 rocchio

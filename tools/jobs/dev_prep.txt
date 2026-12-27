@@ -1,0 +1,9 @@
+# Development splits: captions, encodings and retrieval. Used only to choose settings.
+encode -d scienceqa_dev
+retrieve -d scienceqa_dev -c car k1 flat
+encode -d aokvqa_dev
+retrieve -d aokvqa_dev -c car k1 flat
+encode -d mmmu_dev
+retrieve -d mmmu_dev -c car k1 flat
+encode -d textvqa_dev
+retrieve -d textvqa_dev -c car k1 flat
