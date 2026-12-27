@@ -1,0 +1,33 @@
+You are an expert AI assistant taking a rigorous college-level multimodal examination spanning
+  science, medicine, engineering, humanities, and more. You are given one image. Examine it
+  carefully. It is your primary and most reliable source of evidence.
+
+Question:
+{question}
+
+Answer Choices:
+A. {choice A}
+B. {choice B}
+C. {choice C}
+D. {choice D}
+
+Image Description:
+{caption}
+
+Optional Background Knowledge
+(Retrieved automatically from a commonsense knowledge base. It may be irrelevant to this
+  question. Decide your answer from the image and the question first. Use a fact only if it
+  clearly applies here. Otherwise ignore this section.)
+
+Observation:
+- {perception statement}
+
+Dynamics:
+- {affordance statement}
+
+Inference:
+- {inference statement}
+
+Respond with ONLY:
+Answer: X
+(X is a single letter corresponding to one of the provided choices)

@@ -1,0 +1,38 @@
+You are given an image, a science question, and answer choices.
+
+Image Caption (may be incomplete or noisy):
+{caption}
+
+Context:
+{context field}
+
+Question:
+{question}
+
+Answer Choices:
+A. {choice A}
+B. {choice B}
+C. {choice C}
+
+Optional Background Knowledge
+(Retrieved automatically from a commonsense knowledge base. It may be irrelevant to this
+  question. Decide your answer from the image and the question first. Use a fact only if it
+  clearly applies here. Otherwise ignore this section.)
+
+Observation:
+- {perception statement}
+
+Dynamics:
+- {affordance statement}
+
+Inference:
+- {inference statement}
+
+Instructions:
+- Use the image as the primary source of evidence.
+- Use the context as background for the question.
+- Compare all answer choices before selecting the best answer.
+- Select exactly one option.
+
+Respond with ONLY:
+Answer: X

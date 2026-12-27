@@ -1,0 +1,26 @@
+Full configuration & $K_{final}=3$, P, A, I, mapping of Table~1 & 48.44 & 79.03 & 86.81\\
+\addlinespace
+Stages & Perception only & 48.00 (0.665) & 79.18 (0.853) & --\\
+ & Perception and Affordance & 48.33 (1.000) & 79.03 (1.000) & --\\
+\addlinespace
+Streams & Image only & 48.67 (0.871) & 79.08 (1.000) & --\\
+ & Question only & 48.00 (0.618) & 79.62 (0.323) & --\\
+ & Caption only & 48.67 (0.885) & 79.87 (0.184) & --\\
+\addlinespace
+Stage order & Inference, Affordance, Perception & 48.56 (1.000) & 79.62 (0.366) & --\\
+ & Affordance, Perception, Inference & 48.44 (1.000) & 79.67 (0.250) & --\\
+\addlinespace
+Mapping & ATOMIC$^{20}_{20}$ ontological groups & 48.89 (0.572) & 79.38 (0.419) & --\\
+ & ObjectUse and CapableOf in Affordance & 48.11 (0.761) & 79.33 (0.631) & --\\
+ & Random partition, seed 1 & 49.00 (0.533) & 79.52 (0.403) & --\\
+ & Random partition, seed 2 & 48.56 (1.000) & 79.38 (0.579) & --\\
+ & Random partition, seed 3 & 48.00 (0.585) & 79.33 (0.627) & --\\
+\addlinespace
+Mechanisms & $\alpha=0$ (no anchor) & 48.22 (0.845) & -- & 86.72 (1.000)\\
+ & $\gamma=0$ (no re-ranking) & 48.33 (1.000) & -- & 86.64 (0.754)\\
+ & $\alpha=0$, $\gamma=0$ & 48.67 (0.815) & -- & --\\
+\addlinespace
+Budget & $K_{final}=1$ & 47.78 (0.441) & -- & 86.46 (0.481)\\
+ & $K_{final}=5$ & 47.78 (0.377) & -- & 86.46 (0.424)\\
+ & $K_{final}=7$ & 48.67 (0.875) & -- & 86.64 (0.804)\\
+ & $K_{final}=9$ & 48.00 (0.659) & -- & 86.29 (0.263)\\

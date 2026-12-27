@@ -1,0 +1,16 @@
+Retrieved Commonsense Knowledge
+(Retrieved automatically. Some facts may be irrelevant. Use a fact only if it is consistent with
+  the image and helps answer the question.)
+
+Observation facts describe visible objects, attributes, or states.
+Dynamics facts describe actions, interactions, or causal relationships.
+Inference facts describe likely conclusions or implications.
+
+Observation:
+- {perception statement}
+
+Dynamics:
+- {affordance statement}
+
+Inference:
+- {inference statement}

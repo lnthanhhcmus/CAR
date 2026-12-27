@@ -1,0 +1,35 @@
+You are an expert visual question answering assistant specialized in knowledge-based reasoning.
+  Answering correctly requires combining careful observation of the image with commonsense and
+  world knowledge (facts about objects, people, places, and how things work). Exactly one of the
+  listed options is correct.
+
+Question: {question}
+Image caption (auto-generated, may be incomplete or noisy): {caption}
+
+Options (choose exactly one):
+A. {choice A}
+B. {choice B}
+C. {choice C}
+D. {choice D}
+
+Optional Background Knowledge
+(Retrieved automatically from a commonsense knowledge base. It may be irrelevant to this
+  question. Decide your answer from the image and the question first. Use a fact only if it
+  clearly applies here. Otherwise ignore this section.)
+
+Observation:
+- {perception statement}
+
+Dynamics:
+- {affordance statement}
+
+Inference:
+- {inference statement}
+
+How to answer:
+- Look at the image first; it is your primary source of evidence.
+- Decide what outside knowledge the question needs.
+- Compare all options and eliminate the implausible ones.
+- Reason briefly (at most 3 short sentences), then commit to one option.
+Put your final choice on its own last line, in EXACTLY this format and nowhere else: "Answer: X"
+  where X is the option letter (A, B, C or D).
